@@ -39,14 +39,14 @@ def random_walk(turtle, steps, brush_size, forward_distance):
         timmy.setheading(random.choice(degrees))
         timmy.forward(forward_distance)
 
-def random_circle(turtle, radius, brush_size):
-    for _ in range(36):
+def random_circle(turtle, gap, radius, brush_size):
+    for _ in range(360 // gap):
         timmy.width(random.randint(1, brush_size))
         timmy.pencolor(random_color())
         timmy.circle(radius)
-        timmy.setheading(timmy.heading() + 10)
+        timmy.setheading(timmy.heading() + gap)
 
-random_circle(timmy, 100, 2)
+random_circle(timmy, 3, 100, 2)
 
 
 
